@@ -1,4 +1,4 @@
-# CyberDocs — Free Cybersecurity Playbooks, Runbooks & IRP Guides
+# CyberDocs: Free Cybersecurity Playbooks, Runbooks & IRP Guides
 
 Open-source incident response playbooks, atomic runbooks, and IRP guides by **Alex Linos** ([alexlinos.com](https://alexlinos.com) · [alexlinos.dev](https://alexlinos.dev)), built alongside the **10-Min War Games** incident-response series.
 
@@ -19,7 +19,7 @@ Open-source incident response playbooks, atomic runbooks, and IRP guides by **Al
 
 | ID | Scenario | Companion Episode | Files |
 | :--- | :--- | :--- | :--- |
-| **PB-01** | *First 60 Minutes BEC Playbook — Phished Creds & MFA Token Theft (AiTM)* | [War Game #01](https://www.youtube.com/watch?v=FXnhcjtC8gU) | [Playbook](playbooks/01-aitm-identity-compromise/README.md) · [Action Log](playbooks/01-aitm-identity-compromise/action-log-template.md) · [PowerShell Pack](playbooks/01-aitm-identity-compromise/commands.ps1) |
+| **PB-01** | *First 60 Minutes BEC Playbook: Phished Creds & MFA Token Theft (AiTM)* | [War Game #01](https://www.youtube.com/watch?v=FXnhcjtC8gU) | [Playbook](playbooks/01-aitm-identity-compromise/README.md) · [Action Log](playbooks/01-aitm-identity-compromise/action-log-template.md) · [PowerShell Pack](playbooks/01-aitm-identity-compromise/commands.ps1) |
 
 ---
 
