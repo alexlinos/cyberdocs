@@ -1,6 +1,6 @@
 # First 60 Minutes BEC Playbook — PB-01: Phished Creds & MFA Token Theft (AiTM)
 
-Companion to **10-Min War Game #01**. One compromised user, Microsoft 365, Entra ID P1. Time markers follow the episode: `T+00m` is the helpdesk call.
+Companion to [**10-Min War Game #01**](https://www.youtube.com/watch?v=FXnhcjtC8gU). One compromised user, Microsoft 365, Entra ID P1. Time markers follow the episode: `T+00m` is the helpdesk call.
 
 **Use this when:** a user reports auto-replies or bounces for mail they never sent, or Message Trace shows a burst of outbound shares or invoices.
 
