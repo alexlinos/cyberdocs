@@ -1,0 +1,36 @@
+# CyberDocs — Free Cybersecurity Playbooks, Runbooks & IRP Guides
+
+Open-source incident response playbooks, atomic runbooks, and IRP guides by **Alex Linos** ([alexlinos.com](https://alexlinos.com) · [alexlinos.dev](https://alexlinos.dev)), built alongside the **10-Min War Games** incident-response series.
+
+---
+
+## Repository Structure
+
+| Directory | Purpose |
+| :--- | :--- |
+| [`irp-guides/`](irp-guides/README.md) | Org-level incident response plan (IRP) frameworks, escalation paths, and post-incident review guides. |
+| [`playbooks/`](playbooks/README.md) | Scenario-driven, end-to-end incident response playbooks (each paired with templates and command packs). |
+| [`runbooks/`](runbooks/README.md) | Short, single-purpose operational procedures reused across multiple playbooks. |
+| [`templates/`](templates/README.md) | Reusable incident forms, action logs, and notification templates. |
+
+---
+
+## Playbook Catalog
+
+| ID | Scenario | Companion Episode | Files |
+| :--- | :--- | :--- | :--- |
+| **PB-01** | *First 60 Minutes BEC Playbook — Phished Creds & MFA Token Theft (AiTM)* | War Game #01 | [Playbook](playbooks/01-aitm-identity-compromise/README.md) · [Action Log](playbooks/01-aitm-identity-compromise/action-log-template.md) · [PowerShell Pack](playbooks/01-aitm-identity-compromise/commands.ps1) |
+
+---
+
+## Disclaimer
+
+These documents are tactical field guides for IT and security practitioners. They do **not** replace formal legal counsel, cyber insurance notification requirements, regulatory reporting obligations, or external Digital Forensics & Incident Response (DFIR) when sensitive data exposure, ransomware, or financial/wire fraud is suspected.
+
+Always test PowerShell commands in a non-production or test tenant before running them in a live incident.
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE). Free to download, adapt, and use for your organization.
