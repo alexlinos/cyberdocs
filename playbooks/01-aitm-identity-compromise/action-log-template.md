@@ -3,6 +3,7 @@
 Start it before you click a single disable button. Notepad or a pencil is fine. Write one line per thing you did or found, and put the time first.
 
 ```text
+DATE:                     TICKET:
 USER:                     HANDLER:
 TIMES IN: local / UTC     SCRIBE:
 
