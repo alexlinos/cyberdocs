@@ -37,7 +37,7 @@ Do **not** skip ahead to a password reset. Run these four steps in order:
 1. - [ ] **Delete the rogue device in Entra ID.** `Entra admin center -> Identity -> Devices -> All devices` -> select the rogue device -> **Delete** (or `Remove-MgDevice` in [`commands.ps1`](commands.ps1)). This invalidates the device object and its PRT at the directory level.
 2. - [ ] **Revoke user sessions.** `Users -> user -> Overview -> Revoke sessions` (`Revoke-MgUserSignInSession`). Kills Broker refresh tokens and forces fresh authentication. *(Note: without CAE, existing 60-90m JWT access tokens can linger until expiry.)*
 3. - [ ] **Reset credentials.** Disable/reset in AD first if hybrid (then trigger delta sync or block sign-in in M365), or reset directly in Entra/M365 if cloud-only. Call the user out of band before restoring access.
-4. - [ ] **Audit persistence.** `Authentication methods` -> **Require re-register MFA** and remove any unknown Authenticator apps, phone numbers, or FIDO2 keys. Check Exchange for hidden inbox rules (`Get-InboxRule -IncludeHidden`), forwarding, and Entra Enterprise Apps for rogue OAuth consents.
+4. - [ ] **Audit persistence.** `Authentication methods` -> **Require re-register MFA** and remove any unknown Authenticator apps, phone numbers, or FIDO2 keys. Check Exchange for hidden inbox rules (`Get-InboxRule -Mailbox $TargetUPN -IncludeHidden`), forwarding, and Entra Enterprise Apps for rogue OAuth consents.
 
 ## 5. Tenant-Wide Sweep (`T+30m`)
 

@@ -44,7 +44,8 @@ Connect-MgGraph -Scopes "User.ReadWrite.All", "UserAuthenticationMethod.ReadWrit
 
 # List MFA methods: look for anything the user doesn't recognize, and record it before removing it in the portal
 Get-MgUserAuthenticationMethod -UserId $UPN |
-    Select-Object Id, @{n = 'Type'; e = { $_.AdditionalProperties.'@odata.type' } }
+    Select-Object @{n = 'Type'; e = { $_.AdditionalProperties.'@odata.type' -replace '^#microsoft\.graph\.|AuthenticationMethod$', '' } }, @{n = 'Detail'; e = { (@($_.AdditionalProperties.displayName, $_.AdditionalProperties.phoneNumber, $_.AdditionalProperties.deviceTag) | Where-Object { $_ }) -join ' / ' } }, Id |
+    Format-Table -AutoSize
 # "Require re-register multifactor authentication" is done in the portal: Users > user > Authentication methods
 
 # ==============================================================================
@@ -91,7 +92,7 @@ Get-RecipientPermission -Identity $UPN | Where-Object { $_.Trustee -notlike "NT 
 (Get-Mailbox -Identity $UPN).GrantSendOnBehalfTo
 
 # OAuth consents the user granted
-Get-MgUserOauth2PermissionGrant -UserId $UPN | Select-Object Id, ClientId, Scope
+Get-MgUserOauth2PermissionGrant -UserId $UPN -All | Select-Object Id, ClientId, Scope | Format-Table -AutoSize
 # Remove-MgOauth2PermissionGrant -OAuth2PermissionGrantId "<Id from above>"
 
 # Restricted from sending by outbound spam protection?

@@ -17,3 +17,6 @@ Hawk_*/
 *.csv
 *.zip
 *.evtx
+
+# Local Graph Schema Cache
+.cache/
