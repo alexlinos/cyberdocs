@@ -1,6 +1,6 @@
 # PB-02: Rogue Entra ID Devices & Device Code Phishing (First 60 Minutes)
 
-Companion to **10-Min War Game #02** (in production) and follow-up to [*5-Min Win #04: Block Entra Device Code Flow*](https://youtube.com/shorts/dx7LjWfo77I). Grounded in the December 4, 2026 Huntress campaign (468 rogue Entra-joined Windows devices across 326 identities in 305 organizations).
+Companion to [**10-Min War Game #02**](https://www.youtube.com/watch?v=1dBUgD7tTos) and follow-up to [*5-Min Win #04: Block Entra Device Code Flow*](https://youtube.com/shorts/dx7LjWfo77I). Grounded in the December 4, 2026 Huntress campaign (468 rogue Entra-joined Windows devices across 326 identities in 305 organizations).
 
 **Use this when:** a user remains active in Exchange/SharePoint after a password reset, a strange Windows device appears in Entra ID (`^MH-[0-9A-F]{16}$` or EOL OS build `10.0.19041.928`), or sign-in logs show unexpected `Device Code` flows.
 
