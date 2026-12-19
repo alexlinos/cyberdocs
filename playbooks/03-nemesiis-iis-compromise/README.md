@@ -1,6 +1,6 @@
 # PB-03: NemesIIS Web Server Compromise & Containment (First 60 Minutes)
 
-Companion to **10-Min War Game #03** (in production). Covers rapid triage, offline forensics, eviction, two-patch remediation, ASP.NET `machineKey` rotation, and 4-layer perimeter scoping for **NemesIIS** (`CVE-2026-142748`, CVSS 9.8) and its linked IIS path-equivalence flaw (`CVE-2026-105519`).
+Companion to [**10-Min War Game #03**](https://www.youtube.com/watch?v=NniwYOcDknA). Covers rapid triage, offline forensics, eviction, two-patch remediation, ASP.NET `machineKey` rotation, and 4-layer perimeter scoping for **NemesIIS** (`CVE-2026-142748`, CVSS 9.8) and its linked IIS path-equivalence flaw (`CVE-2026-105519`).
 
 **Use this when:** EDR alerts on `w3wp.exe` spawning `vbc.exe` followed by recon (`whoami`, `netstat`, `tasklist`), IIS/`HTTPERR` logs show `WinSxS` `default.aspx` / `(S(...))` / `(X(...))` probes, or an unpatched `.NET Framework` / IIS web server sat internet-facing after December 8, 2026.
 
