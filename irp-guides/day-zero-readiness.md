@@ -1,6 +1,6 @@
 # Day-Zero IR Readiness Checklist
 
-A one-page setup list to complete before an incident happens. Every item here is something small IT teams end up wishing they had sorted out before a real breach.
+A one-page setup list to complete before an incident happens. Every item here is something IT and security teams end up wishing they had sorted out before a real breach.
 
 ---
 

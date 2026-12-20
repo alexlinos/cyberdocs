@@ -1,6 +1,6 @@
 # Incident Roles & Severity Levels
 
-A one-page reference for lean IT teams. Keep roles simple so everyone knows their job in the first five minutes.
+A one-page reference for IT and security teams. Keep roles simple so everyone knows their job in the first five minutes.
 
 ---
 
